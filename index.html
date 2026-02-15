@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ご利用前の確認</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #333;
+}
+.container {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  text-align: center;
+  width: 90%;
+  max-width: 420px;
+}
+h1 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 30px;
+}
+.btn {
+  display: block;
+  width: 100%;
+  padding: 15px 0;
+  margin: 12px 0;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+}
+.yes {
+  background-color: #4CAF50;
+  color: #fff;
+}
+.no {
+  background-color: #e0e0e0;
+  color: #333;
+}
+.footer {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #999;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+  <h1>サービスご利用前の確認</h1>
+  <p>本サービスは18歳以上の方を対象としています。<br>年齢をご確認ください。</p>
+
+  <button class="btn yes" onclick="window.location.href='https://matching-affi.jp/link.php?i=phij8aangkvc&m=miaaasrgoqm9'">
+    18歳以上です
+  </button>
+
+  <button class="btn no" onclick="alert('18歳未満の方はご利用いただけません。');">
+    18歳未満です
+  </button>
+
+  <div class="footer">
+    ※18歳未満の方のご利用は法律で禁止されています。
+  </div>
+</div>
+</body>
+</html>
